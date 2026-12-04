@@ -21,7 +21,7 @@ def one_hot_encode(df):
   categorical_features = ["Major_Category", "Primary_Use_Case", "Institutional_Policy", "Paid_Subscription"]
   df_encoded = pd.get_dummies(df,columns=categorical_features, dtype=float)
   return df_encoded
-  
+
 
 def numerical_scaling(X_train, X_test):
   numeric_cols = [
@@ -67,6 +67,6 @@ def preprocess_data():
   X_train, X_test = numerical_scaling(X_train, X_test)
   
   return X_train, X_test, y_train, y_test 
-  
 
-  
+
+
